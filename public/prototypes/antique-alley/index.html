@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prop rentals concept for Antique Alley</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@1&family=Oswald:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--olive:#5f7a0b;--olive-d:#4a5f07;--olive-l:#eef3dc;--ink:#2a2119;--mute:#6f655b;--paper:#faf8f3;--card:#fff;--line:#e7e1d6;--tile:#efe9de;--wood:#4b2c19;--warn:#a3420f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.os{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:500;line-height:1.1;margin:0;text-transform:uppercase;letter-spacing:.01em}
+button,input,select,textarea{font:inherit;font-size:16px;color:inherit}
+button{cursor:pointer}
+a{color:var(--olive)}
+:focus-visible{outline:3px solid #b8d45a;outline-offset:2px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.note{background:#1f1813;color:#e9e1d4;font-size:14px;padding:8px 0}
+.note .wrap{display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap}
+.note a{color:#c9e37a;text-decoration:none;font-weight:600}
+.count{background:#c9e37a;color:#1f1813;border-radius:99px;font-size:12px;padding:1px 7px;margin-left:4px;font-weight:700}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px 32px;padding:18px 20px;flex-wrap:wrap}
+.brand{text-decoration:none;color:var(--ink)}
+.brand b{font-family:"IM Fell English",Georgia,serif;font-style:italic;font-weight:400;font-size:42px;line-height:1;display:block}
+.brand span{font-family:Oswald,sans-serif;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.call{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.call strong{font-family:Oswald,sans-serif;font-weight:500;color:var(--mute);letter-spacing:.03em}
+.call strong em{font-style:normal;color:var(--ink)}
+.minisearch{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:#fff}
+.minisearch input{border:0;padding:9px 14px;width:200px;background:transparent}
+.minisearch button{border:0;background:var(--olive);color:#fff;font-family:Oswald,sans-serif;padding:0 18px;letter-spacing:.04em}
+nav{background:var(--olive)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto}
+nav a{color:#fff;text-decoration:none;font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:14px 18px;white-space:nowrap;border-bottom:3px solid transparent}
+nav a.on{border-bottom-color:#fff;background:var(--olive-d)}
+.hero{color:#fff;background:
+ linear-gradient(90deg,rgba(30,18,10,.82),rgba(30,18,10,.55)),
+ repeating-linear-gradient(90deg,rgba(0,0,0,.25) 0 2px,transparent 2px 160px),
+ repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 9px),
+ linear-gradient(90deg,#7a4426,#8f5733 22%,#6d3b20 45%,#87502d 70%,#6a3a20);padding:44px 0 40px}
+.hero .wrap{display:grid;gap:16px}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:600}
+.hero p{margin:0;max-width:62ch;color:#efe6da;font-size:18px}
+.tag-line{font-family:"IM Fell English",Georgia,serif;font-style:italic;font-size:22px;color:#e3d3bd}
+.search{display:flex;gap:8px;max-width:760px}
+.search input{flex:1;padding:12px 18px;border-radius:99px;border:0;min-height:52px;background:#fff;color:var(--ink)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.06);color:#fff;border-radius:99px;padding:7px 15px;min-height:40px;font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.05em;font-size:14px}
+.chip.on{background:var(--olive);border-color:var(--olive)}
+main{padding:28px 0 64px}
+.cat{display:grid;grid-template-columns:250px minmax(0,1fr);gap:30px;align-items:start}
+aside{display:grid;gap:18px;position:sticky;top:12px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:14px}
+.box h3{color:var(--olive);font-size:18px}
+.box ul{margin:0;padding-left:18px;font-size:15px}
+.box p{margin:0;font-size:15px;color:var(--mute)}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+select,input[type=date],input[type=text],input[type=email],input[type=tel],textarea{padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;min-height:44px;width:100%}
+.dates{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.check{display:flex;gap:8px;align-items:center;font-weight:400}
+.check input{width:20px;height:20px;accent-color:var(--olive)}
+.res{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.res b{font-family:Oswald,sans-serif;font-weight:500;font-size:22px;text-transform:uppercase;color:var(--olive)}
+.res small{color:var(--mute);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:grid;transition:box-shadow .15s,transform .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(60,40,20,.12)}
+.pic{background:var(--tile);color:#4b2c19;aspect-ratio:4/3;display:grid;place-items:center;position:relative}
+.pic svg{width:56%;height:auto}
+.tag{position:absolute;left:10px;top:10px;font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px;background:#fff;color:var(--olive)}
+.tag.held{color:var(--warn)}
+.cbody{padding:12px 14px 16px;display:grid;gap:5px}
+.cbody h3{font-size:16px;color:var(--olive);line-height:1.3}
+.meta{font-size:14px;color:var(--mute)}
+.price{font-size:15px}
+.price b{color:var(--ink);font-size:17px}
+.empty{padding:40px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:14px}
+.back{color:var(--olive);text-decoration:none;font-weight:600;display:inline-block;margin-bottom:16px;padding:8px 0}
+.item{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:start}
+.item .pic{border-radius:16px}
+.item .pic svg{width:48%}
+.item h1{font-size:clamp(30px,4vw,42px);margin:6px 0 12px;color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px;margin:16px 0;font-size:16px}
+.facts span{display:block;font-size:13px;color:var(--mute);font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.05em}
+.rates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}
+.rate{border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--card)}
+.rate span{display:block;font-size:13px;color:var(--mute);font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.05em}
+.rate b{font-size:24px;font-family:Oswald,sans-serif;font-weight:500;color:var(--olive)}
+h2{font-size:22px;margin:22px 0 10px;color:var(--olive)}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;font-size:13px;text-align:center}
+.cal div{padding:6px 0;border-radius:6px;background:var(--tile)}
+.cal .b{background:#f5dccb;color:var(--warn);text-decoration:line-through}
+.cal .p{background:var(--olive);color:#fff}
+.cal .h{background:transparent;color:var(--mute);font-weight:700}
+.legend{font-size:14px;color:var(--mute);margin-top:6px}
+.btn{background:var(--olive);color:#fff;border:0;border-radius:10px;padding:12px 20px;font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:17px;min-height:50px}
+.btn:hover{background:var(--olive-d)}
+.btn.alt{background:transparent;color:var(--olive);border:1px solid var(--olive)}
+form{display:grid;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:18px}
+form h3{font-size:22px;color:var(--olive)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.est{background:var(--olive-l);border-radius:10px;padding:12px 14px;font-size:16px}
+.est b{color:var(--olive-d);font-size:21px}
+.done{border:2px solid var(--olive);border-radius:16px;padding:20px;margin-top:18px;background:var(--card)}
+.done h3{font-size:24px;margin-bottom:6px;color:var(--olive)}
+.ownhead h1{font-size:clamp(30px,4vw,42px);color:var(--olive);margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);font-size:16px;vertical-align:middle}
+th{font-size:13px;color:var(--mute);font-family:Oswald,sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:.05em}
+.st{font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px;white-space:nowrap}
+.st.pending{background:#fdf0d5;color:#8a5a00}
+.st.approved{background:var(--olive-l);color:var(--olive-d)}
+.st.declined{background:var(--tile);color:var(--mute)}
+.acts{display:flex;gap:6px;flex-wrap:wrap}
+.acts button{padding:8px 12px;min-height:40px;border-radius:8px;border:1px solid var(--line);background:#fff;font-weight:600}
+.acts .ok{background:var(--olive);color:#fff;border-color:var(--olive)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 20px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.stat b{display:block;font-family:Oswald,sans-serif;font-size:36px;font-weight:500;line-height:1.1;color:var(--olive)}
+.stat span{font-size:15px;color:var(--mute)}
+footer{background:#1f1813;color:#d9cfc1;padding:28px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer b{font-family:"IM Fell English",Georgia,serif;font-style:italic;font-weight:400;font-size:22px;color:#fff;display:block}
+[hidden]{display:none!important}
+@media(max-width:860px){.cat,.item{grid-template-columns:minmax(0,1fr)}aside{position:static}.minisearch{display:none}}
+@media(max-width:600px){.two,.stats{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.brand b{font-size:34px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute);font-size:13px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head><body>
+<div class="note"><div class="wrap"><span>A redesign idea for Antique Alley by Gobind, <a href="https://gmakkar.ca">gmakkar.ca</a>. Sample items, not a live page.</span><span><a href="#catalogue" id="nCat">Customer view</a> · <a href="#owner" id="nOwn">Shop's view<span class="count" id="nCount"></span></a></span></div></div>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="#catalogue"><b>Antique Alley</b><span>Antique collectables &amp; movie props · 605 Front Street, New Westminster</span></a>
+    <div class="call"><strong>CALL US <em>604-759-1422</em></strong><div class="minisearch"><input type="text" aria-label="Search the shop" placeholder="Search the shop"><button type="button">Search</button></div></div>
+  </div>
+  <nav><div class="wrap"><a href="#catalogue">Home</a><a href="#catalogue">Shop</a><a href="#catalogue" class="on">Rentals</a><a href="#catalogue">Buying</a><a href="#catalogue">Contact</a><a href="#catalogue">About</a></div></nav>
+</header>
+<section class="hero" id="hero"><div class="wrap">
+  <div class="tag-line">Buying, selling, renting since 2003</div>
+  <h1>Prop rentals</h1>
+  <p>Find the right piece for your set, check the dates it's free, and send a hold request in a minute.</p>
+  <div class="search"><input id="q" type="search" placeholder="Try rotary phone, 1950s, chrome, lamp…" aria-label="Search props"></div>
+  <div class="chips" id="chips"></div>
+</div></section>
+
+<main><div class="wrap">
+  <section id="vCat" class="cat">
+    <aside>
+      <div class="box"><h3>Find a prop</h3>
+      <label>Era<select id="era"></select></label>
+      <div><label>Free between</label><div class="dates"><input type="date" id="from" aria-label="From"><input type="date" id="to" aria-label="To"></div></div>
+      <label>Sort<select id="sort"><option value="pop">Most requested</option><option value="new">Oldest era first</option><option value="lo">Weekly rate, low to high</option><option value="hi">Weekly rate, high to low</option></select></label>
+      <label class="check"><input type="checkbox" id="avail"> Hide items on hold now</label></div>
+      <div class="box"><h3>Rental rates</h3><ul><li>1 week: 40% of the sale price</li><li>2 weeks: 50%</li><li>3 weeks: 55%</li></ul><p>Pickup at the shop, or delivery on request. Call 604-759-1422.</p></div>
+    </aside>
+    <div>
+      <div class="res"><b id="resN"></b><small>Weekly rates shown on each prop</small></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section id="vItem" hidden></section>
+
+  <section id="vOwn" hidden>
+    <div class="ownhead"><h1>Hold requests</h1><p class="meta" style="margin:0">The shop's side: every request in one list, approved with one tap. Sample data.</p></div>
+    <div class="stats" id="stats"></div>
+    <table class="stack"><thead><tr><th>Production</th><th>Prop</th><th>Dates</th><th>Est. rental</th><th>Status</th><th></th></tr></thead><tbody id="reqs"></tbody></table>
+  </section>
+</div></main>
+
+<footer><div class="wrap"><div><b>Antique Alley</b>605 Front Street · New Westminster, BC V3M 1A1 · 604-759-1422</div><div>Redesign concept by Gobind · gmakkar.ca</div></div></footer>
+<script>
+{
+const G={
+phone:'<rect x="22" y="30" width="56" height="54" rx="8"/><circle cx="50" cy="57" r="15"/><circle cx="50" cy="57" r="4"/><path d="M14 30c0-12 72-12 72 0v6H70v-6H30v6H14z"/>',
+table:'<path d="M14 40h72M50 40v40M34 80h32"/><path d="M8 52h14v28M22 66H8M92 52H78v28M78 66h14"/>',
+radio:'<path d="M18 86V44c0-20 64-20 64 0v42z"/><circle cx="50" cy="52" r="14"/><path d="M40 52h20M50 42v20"/><circle cx="36" cy="76" r="4"/><circle cx="64" cy="76" r="4"/>',
+lamp:'<path d="M30 18h40l10 28H20z"/><path d="M50 46v34M32 86h36"/>',
+typewriter:'<path d="M30 30V14h40v16"/><path d="M14 80l8-50h56l8 50z"/><path d="M26 56h48M28 66h44M30 74h40"/>',
+trunk:'<rect x="12" y="32" width="76" height="50" rx="4"/><path d="M12 46h76M32 32v50M68 32v50M42 32v-8h16v8"/>',
+clock:'<circle cx="50" cy="50" r="16"/><path d="M50 50V40M50 50l7 5M50 20v-10M50 80v10M20 50H10M80 50h10M29 29l-7-7M71 71l7 7M71 29l7-7M29 71l-7 7"/>',
+tv:'<rect x="14" y="20" width="72" height="54" rx="6"/><rect x="22" y="28" width="44" height="38" rx="6"/><circle cx="76" cy="36" r="3"/><circle cx="76" cy="48" r="3"/><path d="M24 74l-4 12M76 74l4 12"/>',
+sideboard:'<rect x="8" y="34" width="84" height="38" rx="3"/><path d="M36 34v38M64 34v38M30 54h0M42 54h0M58 54h0M70 54h0M16 72l-2 12M84 72l2 12"/>',
+sign:'<rect x="12" y="20" width="76" height="40" rx="20"/><path d="M28 40h44M30 60v28M70 60v28"/>',
+suitcase:'<rect x="14" y="34" width="72" height="48" rx="6"/><path d="M38 34v-10h24v10M14 52h72"/>',
+records:'<circle cx="50" cy="50" r="34"/><circle cx="50" cy="50" r="22"/><circle cx="50" cy="50" r="8"/>',
+register:'<path d="M18 86V46h64v40z"/><path d="M26 46V22h48v24"/><path d="M34 32h32M28 58h8M44 58h8M60 58h8M28 70h8M44 70h8M60 70h8"/>',
+chair:'<path d="M24 60c-6-30 4-44 26-44s32 14 26 44z"/><path d="M18 60h64v10H18zM50 70v12M34 88l16-6 16 6"/>',
+vase:'<path d="M38 14h24M40 14c0 10-18 18-18 42s14 30 28 30 28-6 28-30-18-32-18-42"/>',
+desk:'<path d="M12 46h76M18 46v40M82 46v40M24 30h52v16"/><path d="M60 54h22v14H60"/>',
+fan:'<circle cx="50" cy="40" r="26"/><path d="M50 40c0-14 12-18 12-8s-12 8-12 8 14 2 10 10-10-2-10-10c-8 10-18 4-12-2s12 2 12 2M50 66v14M34 86h32"/>',
+toaster:'<rect x="14" y="36" width="72" height="44" rx="14"/><path d="M34 36V26M66 36V26M86 56h6"/>',
+bowl:'<path d="M14 40h72c0 22-16 34-36 34S14 62 14 40zM40 74l-4 12h28l-4-12"/>',
+boombox:'<rect x="8" y="32" width="84" height="48" rx="6"/><circle cx="28" cy="58" r="13"/><circle cx="72" cy="58" r="13"/><path d="M42 44h16M30 32V22h40v10"/>',
+bulb:'<path d="M50 14c-14 0-22 12-22 26 0 10 10 16 12 28h20c2-12 12-18 12-28 0-14-8-26-22-26zM40 76h20M42 84h16"/>',
+chest:'<path d="M12 46c0-26 76-26 76 0v36H12zM12 46h76M42 52h16v10H42"/>'
+};
+const svg=k=>'<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+G[k]+'</svg>';
+const D=n=>{const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+n);return d};
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const fmt=d=>d.toLocaleDateString('en-CA',{month:'short',day:'numeric'});
+const money=n=>'$'+Math.round(n).toLocaleString('en-CA');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// [id,name,category,era,price,glyph,condition,size,booked [startOffset,endOffset],pop]
+const I=[
+['phone','Rotary wall telephone, ivory','Electronics','1960s',85,'phone','Working bell, cord intact','25 × 20 × 18 cm',[[3,12]],9],
+['diner','Chrome diner table with two vinyl chairs','Furniture','1950s',450,'table','Light pitting on chrome','Table 90 cm round',[[1,14]],10],
+['radio','Tube radio in walnut case','Electronics','1940s',180,'radio','Dial lights up, no sound','40 × 28 × 22 cm',[],7],
+['banker','Brass desk lamp with green glass shade','Lighting','1930s',120,'lamp','Rewired, works','38 cm tall',[],8],
+['type','Manual typewriter, two-tone grey','Office','1960s',150,'typewriter','Keys and carriage work','33 × 32 × 12 cm',[[18,30]],8],
+['trunk','Leather and wood steamer trunk','Luggage','1920s',275,'trunk','Worn corners, solid','90 × 55 × 50 cm',[],6],
+['sunburst','Starburst wall clock, gilt','Decor','1960s',95,'clock','Battery movement','60 cm across',[],5],
+['console','Console TV in wood cabinet','Electronics','1970s',220,'tv','Not working, screen intact','100 × 80 × 45 cm',[[6,20]],7],
+['teak','Teak sideboard with sliding doors','Furniture','1960s',650,'sideboard','Minor scratches on top','180 × 75 × 45 cm',[],9],
+['gas','Enamel gas station sign, round','Signs','1950s',240,'sign','Chips at edges, reads well','76 cm across',[],6],
+['cases','Hard-shell suitcase set of three','Luggage','1960s',110,'suitcase','Clean interiors','Largest 66 cm',[[2,6]],4],
+['lps','Crate of 50 rock and disco LPs','Music','1970s',140,'records','Sleeves show wear','Standard crate',[],5],
+['till','Cast iron cash register','Office','1910s',520,'register','Drawer opens, keys stiff','45 × 40 × 40 cm',[],7],
+['fringe','Floor lamp with silk fringe shade','Lighting','1920s',160,'lamp','Rewired, works','165 cm tall',[],4],
+['swivel','Orange swivel lounge chair','Furniture','1970s',380,'chair','Original upholstery','80 × 80 × 85 cm',[[9,16]],8],
+['milk','Milk glass vase set of four','Decor','1950s',45,'vase','No chips','12 to 24 cm',[],3],
+['school','Wooden school desk with flip lid','Furniture','1940s',130,'desk','Carvings in lid','60 × 45 × 70 cm',[],5],
+['fan','Oscillating desk fan, steel blades','Electronics','1940s',90,'fan','Works, a little loud','40 cm tall',[],4],
+['boom','Twin-cassette boombox','Electronics','1980s',160,'boombox','Radio works, decks untested','60 × 25 × 15 cm',[[0,4]],6],
+['toast','Chrome two-slice toaster','Kitchen','1950s',60,'toaster','Display only','28 × 18 × 20 cm',[],3],
+['punch','Pressed glass punch bowl with cups','Kitchen','1930s',70,'bowl','Twelve cups, one chipped','35 cm bowl',[],2],
+['blanket','Pine dome-top blanket box','Furniture','1900s',350,'chest','Original paint traces','95 × 50 × 55 cm',[],6],
+['bulbs','Boxed set of glass Christmas bulbs','Seasonal','1960s',25,'bulb','Box worn, bulbs intact','Box of 12',[],3],
+['dial','Bakelite desk telephone, black','Electronics','1940s',110,'phone','Display only','22 × 18 × 15 cm',[],5]
+].map(a=>({id:a[0],name:a[1],cat:a[2],era:a[3],price:a[4],g:a[5],cond:a[6],size:a[7],booked:a[8].map(([s,e])=>[D(s),D(e)]),pop:a[9]}));
+const byId=Object.fromEntries(I.map(x=>[x.id,x]));
+const cats=['All',...new Set(I.map(x=>x.cat))];
+const eras=['Any era',...[...new Set(I.map(x=>x.era))].sort()];
+const rate=(p,w)=>p*({1:.4,2:.5,3:.55}[w]||0);
+const heldNow=x=>x.booked.some(([s,e])=>s<=D(0)&&e>=D(0));
+const free=(x,a,b)=>!x.booked.some(([s,e])=>s<=b&&e>=a);
+const S={cat:'All',q:'',era:'Any era',sort:'pop',from:'',to:'',avail:false};
+let R=[
+{prod:'Riverside Pictures',who:'Dana, set decoration',item:'diner',s:D(1),e:D(14),st:'approved'},
+{prod:'North Shore Films',who:'Sam, props buyer',item:'console',s:D(6),e:D(20),st:'approved'},
+{prod:'Columbia Street Wedding',who:'Priya',item:'fringe',s:D(4),e:D(8),st:'pending'},
+{prod:'Quayside Theatre',who:'Alex, stage manager',item:'type',s:D(18),e:D(30),st:'pending'},
+{prod:'Student short film',who:'Jordan',item:'boom',s:D(0),e:D(4),st:'declined'}
+];
+const $=id=>document.getElementById(id);
+$('chips').innerHTML=cats.map(c=>'<button class="chip" data-c="'+c+'">'+c+'</button>').join('');
+$('era').innerHTML=eras.map(e=>'<option>'+e+'</option>').join('');
+function card(x){const h=heldNow(x);return '<a class="card" href="#item-'+x.id+'"><div class="pic">'+svg(x.g)+'<span class="tag'+(h?' held':'')+'">'+(h?'On hold now':'Available')+'</span></div><div class="cbody"><h3>'+x.name+'</h3><div class="meta">'+x.era+' · '+x.cat+'</div><div class="price"><b>'+money(rate(x.price,1))+'</b> / week · '+money(x.price)+' to buy</div></div></a>'}
+function list(){
+  const q=S.q.trim().toLowerCase();const a=S.from?new Date(S.from+'T00:00'):null,b=S.to?new Date(S.to+'T00:00'):a;
+  let L=I.filter(x=>(S.cat==='All'||x.cat===S.cat)&&(S.era==='Any era'||x.era===S.era)&&(!q||(x.name+' '+x.cat+' '+x.era).toLowerCase().includes(q))&&(!S.avail||!heldNow(x))&&(!a||free(x,a,b)));
+  const f={pop:(p,r)=>r.pop-p.pop,new:(p,r)=>p.era.localeCompare(r.era),lo:(p,r)=>p.price-r.price,hi:(p,r)=>r.price-p.price}[S.sort];L.sort(f);
+  $('resN').textContent=L.length+' of '+I.length+' props';
+  $('grid').innerHTML=L.length?L.map(card).join(''):'<div class="empty">Nothing matches. Try another era or clear the dates.</div>';
+  for(const c of document.querySelectorAll('.chip'))c.classList.toggle('on',c.dataset.c===S.cat);
+}
+function cal(x,ps,pe){let h=['S','M','T','W','T','F','S'].map(d=>'<div class="h">'+d+'</div>').join('');const st=D(0);const pad=st.getDay();for(let i=0;i<pad;i++)h+='<div style="background:none"></div>';for(let i=0;i<28;i++){const d=D(i);const b=x.booked.some(([s,e])=>s<=d&&e>=d);const p=ps&&pe&&d>=ps&&d<=pe;h+='<div class="'+(b?'b':p?'p':'')+'">'+d.getDate()+'</div>'}return h}
+function item(id){
+  const x=byId[id];if(!x){location.hash='catalogue';return}
+  const nb=x.booked.find(([s,e])=>e>=D(0));
+  $('vItem').innerHTML='<a class="back" href="#catalogue">← Back to all props</a><div class="item"><div><div class="pic">'+svg(x.g)+'<span class="tag'+(heldNow(x)?' held':'')+'">'+(heldNow(x)?'On hold until '+fmt(nb[1]):'Available now')+'</span></div><p class="meta">Sample photo placeholder. Real listings would show the shop\'s own photos.</p></div><div><div class="meta">'+x.era+' · '+x.cat+' · Item AA-'+(1000+I.indexOf(x))+'</div><h1>'+x.name+'</h1><div class="facts"><div><span>Condition</span>'+x.cond+'</div><div><span>Size</span>'+x.size+'</div><div><span>To buy</span>'+money(x.price)+'</div><div><span>Pickup</span>605 Front Street, or delivery on request</div></div><div class="rates">'+[1,2,3].map(w=>'<div class="rate"><span>'+w+' week'+(w>1?'s':'')+'</span><b>'+money(rate(x.price,w))+'</b></div>').join('')+'</div><h2>Next four weeks</h2><div class="cal" id="cal">'+cal(x)+'</div><div class="legend">Crossed out: already on hold. Green: your dates.</div><div id="hold"><button class="btn" id="open" style="margin-top:18px;width:100%">Request a hold</button></div></div></div>';
+  $('open').onclick=()=>form(x);
+}
+function form(x){
+  let k=2;while(!free(x,D(k),D(k+6))&&k<60)k++;const s=D(k),e=D(k+6);
+  $('hold').innerHTML='<form id="f"><h3 style="font-size:24px">Hold this prop</h3><div class="two"><label>Pickup<input type="date" id="fs" value="'+iso(s)+'" required></label><label>Return<input type="date" id="fe" value="'+iso(e)+'" required></label></div><div class="two"><label>Production or event<input type="text" id="fp" required value="Fraser Street Productions"></label><label>Your name and role<input type="text" id="fw" required value="Morgan, set dresser"></label></div><div class="two"><label>Email<input type="email" id="fm" required value="morgan@example.com"></label><label>Phone<input type="tel" id="ft" value="604 555 0142"></label></div><label class="check"><input type="checkbox" id="fd"> I need delivery</label><label>Notes for the shop<textarea id="fn" rows="2">Kitchen scene, shooting Tuesday and Wednesday.</textarea></label><div class="est" id="est"></div><button class="btn" type="submit">Send hold request</button><p class="meta" style="margin:0">Sample details filled in for the demo.</p></form>';
+  const up=()=>{const a=new Date($('fs').value+'T00:00'),b=new Date($('fe').value+'T00:00');const days=Math.round((b-a)/864e5)+1;const w=Math.ceil(days/7);const clash=!free(x,a,b);$('cal').innerHTML=cal(x,a,b);$('est').innerHTML=days<1?'Return date is before pickup.':clash?'<span style="color:var(--warn)">Those dates overlap an existing hold. Try other dates.</span>':w>3?days+' days. Longer rentals are priced by the shop.':days+' days, billed as '+w+' week'+(w>1?'s':'')+': <b>'+money(rate(x.price,w))+'</b> estimated rental';return days>0&&!clash};
+  up();$('fs').onchange=up;$('fe').onchange=up;
+  $('f').onsubmit=ev=>{ev.preventDefault();if(!up())return;const r={prod:$('fp').value,who:$('fw').value,item:x.id,s:new Date($('fs').value+'T00:00'),e:new Date($('fe').value+'T00:00'),st:'pending',mine:1};R.unshift(r);count();
+    $('hold').innerHTML='<div class="done"><h3>Request sent</h3><p style="margin:0 0 12px">'+esc(x.name)+' for '+esc(r.prod)+', '+fmt(r.s)+' to '+fmt(r.e)+'. The shop gets it right away and confirms by email.</p><a class="btn alt" href="#owner" style="display:inline-block;text-decoration:none">See it from the shop\'s side</a></div>'};
+}
+function count(){const n=R.filter(r=>r.st==='pending').length;$('nCount').textContent=n;$('nCount').hidden=!n}
+function own(){
+  const est=r=>{const w=Math.ceil((Math.round((r.e-r.s)/864e5)+1)/7);return w>3?'Quote':money(rate(byId[r.item].price,w))};
+  const ap=R.filter(r=>r.st==='approved');
+  $('stats').innerHTML=[[R.filter(r=>r.st==='pending').length,'waiting for you'],[ap.length,'props out on hold'],[money(ap.reduce((t,r)=>t+(parseInt(est(r).slice(1).replace(/,/g,''))||0),0)),'booked rentals']].map(s=>'<div class="stat"><b>'+s[0]+'</b><span>'+s[1]+'</span></div>').join('');
+  $('reqs').innerHTML=R.map((r,i)=>'<tr><td><b>'+esc(r.prod)+'</b><br><span class="meta">'+esc(r.who)+'</span></td><td>'+byId[r.item].name+'</td><td>'+fmt(r.s)+' to '+fmt(r.e)+'</td><td>'+est(r)+'</td><td><span class="st '+r.st+'">'+r.st[0].toUpperCase()+r.st.slice(1)+'</span></td><td>'+(r.st==='pending'?'<div class="acts"><button class="ok" data-i="'+i+'" data-a="approved">Approve</button><button data-i="'+i+'" data-a="declined">Decline</button></div>':'')+'</td></tr>').join('');
+}
+$('reqs').onclick=e=>{const b=e.target.closest('button');if(!b)return;R[b.dataset.i].st=b.dataset.a;own();count()};
+$('chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;S.cat=b.dataset.c;if(location.hash!=='#catalogue'&&location.hash)location.hash='catalogue';list()};
+$('q').oninput=e=>{S.q=e.target.value;if(!$('vCat').hidden)list();else{location.hash='catalogue'}};
+$('era').onchange=e=>{S.era=e.target.value;list()};
+$('sort').onchange=e=>{S.sort=e.target.value;list()};
+$('from').onchange=e=>{S.from=e.target.value;list()};
+$('to').onchange=e=>{S.to=e.target.value;list()};
+$('avail').onchange=e=>{S.avail=e.target.checked;list()};
+function route(){
+  const h=location.hash.slice(1)||'catalogue';const isItem=h.startsWith('item-');const isOwn=h==='owner';
+  $('vCat').hidden=isItem||isOwn;$('vItem').hidden=!isItem;$('vOwn').hidden=!isOwn;$('hero').hidden=isItem||isOwn;
+  
+  if(isItem)item(h.slice(5));else if(isOwn)own();else list();
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);count();route();
+}
+</script>
+</body></html>
