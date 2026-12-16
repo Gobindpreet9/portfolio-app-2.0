@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lessons and repairs concept for Neil Douglas Guitar Shop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;800&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--org:#c25a22;--org-d:#9c4517;--org-l:#fbeadf;--ink:#2b1a16;--brown:#3b1f1a;--mute:#6e615b;--paper:#faf7f2;--card:#fff;--line:#e8e0d6;--cream:#f2ede4;--sky:#1d4fa3;--ok:#2f7a3d;--ok-l:#e3f2e5;--warn:#a3420f}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Open Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.bt{font-family:Bitter,Georgia,serif;font-weight:700;line-height:1.15;margin:0}
+button,input,select,textarea{font:inherit;font-size:16px;color:inherit}
+button{cursor:pointer}
+a{color:var(--org-d)}
+:focus-visible{outline:3px solid #f0a874;outline-offset:2px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 18px}
+.note{background:var(--brown);color:#eadbd2;font-size:13px;padding:7px 0}
+.note .wrap{display:flex;justify-content:space-between;gap:4px 16px;flex-wrap:wrap}
+.note a{color:#ffc79f;text-decoration:none;font-weight:600}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px 24px;padding:16px 18px;flex-wrap:wrap}
+.brand{text-decoration:none;color:var(--ink);display:grid;gap:2px}
+.brand b{font-family:Bitter,Georgia,serif;font-weight:800;font-size:clamp(19px,4.6vw,28px);letter-spacing:.06em;text-transform:uppercase}
+.brand span{font-size:13px;color:var(--mute)}
+.call{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.call a{text-decoration:none;font-weight:700;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:15px;white-space:nowrap}
+.call a.p{background:var(--org);border-color:var(--org);color:#fff}
+nav{border-top:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:center;gap:2px}
+nav a{color:var(--ink);text-decoration:none;text-transform:uppercase;letter-spacing:.1em;font-size:13px;font-weight:600;padding:13px 14px 11px;border-bottom:3px solid transparent;white-space:nowrap}
+nav a.on{border-bottom-color:var(--brown)}
+.hero{color:#fff;background:linear-gradient(100deg,rgba(43,26,22,.92),rgba(43,26,22,.55) 60%,rgba(43,26,22,.25)),linear-gradient(160deg,#1d4fa3 0 18%,#c25a22 18% 70%,#a84b19 70%);padding:34px 0 32px}
+.hero .wrap{display:grid;gap:12px}
+.hero .script{font-family:Bitter,serif;font-style:italic;font-weight:500;color:#ffd7bb;font-size:18px}
+.hero h1{font-size:clamp(28px,5.4vw,44px);font-weight:800;max-width:20ch}
+.hero p{margin:0;max-width:60ch;color:#f6e7dd;font-size:17px}
+.today{display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:8px 12px;font-size:14px;width:fit-content;max-width:100%}
+.dot{width:9px;height:9px;border-radius:50%;background:#7ee08f;flex:none}
+.dot.off{background:#ff9b84}
+main{padding:26px 0 60px}
+.view{display:none}
+.view.on{display:block}
+.two{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:24px;align-items:start}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:14px}
+.box h2{font-size:22px}
+.box h3{font-size:17px}
+.step{display:flex;gap:10px;align-items:center}
+.step i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--brown);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700;flex:none}
+.muted{color:var(--mute);font-size:14px;margin:0}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 15px;min-height:42px;font-weight:600;font-size:15px}
+.chip.on{background:var(--brown);border-color:var(--brown);color:#fff}
+.teachers{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tch{border:1px solid var(--line);border-radius:12px;padding:12px;text-align:left;background:#fff;display:grid;gap:3px}
+.tch b{font-size:15px}
+.tch span{font-size:13px;color:var(--mute);line-height:1.35}
+.tch.on{border-color:var(--org);box-shadow:0 0 0 2px var(--org) inset;background:var(--org-l)}
+.slots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.day{display:grid;gap:6px;align-content:start}
+.day h4{margin:0;font-size:13px;text-align:center;color:var(--mute);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.slot{border:1px solid var(--line);background:#fff;border-radius:8px;padding:7px 2px;font-size:13px;font-weight:600;text-align:center}
+.slot:disabled{background:transparent;color:#c4b8b0;text-decoration:line-through;cursor:default;border-style:dashed}
+.slot.on{background:var(--org);border-color:var(--org);color:#fff}
+label{display:grid;gap:5px;font-size:14px;font-weight:600}
+input[type=text],input[type=tel],input[type=email],select,textarea{padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;min-height:44px;width:100%}
+textarea{min-height:84px;resize:vertical}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{flex:1;border:0;background:#fff;padding:10px 6px;font-weight:600;font-size:14px}
+.seg button.on{background:var(--brown);color:#fff}
+.btn{border:0;border-radius:10px;background:var(--org);color:#fff;font-weight:700;padding:13px 18px;min-height:48px}
+.btn:disabled{background:#d9c9bf;cursor:not-allowed}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.sum{display:grid;gap:8px;font-size:15px}
+.sum div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding-bottom:7px}
+.sum div span:first-child{color:var(--mute)}
+.sum div span:last-child{font-weight:600;text-align:right}
+.done{background:var(--ok-l);border:1px solid #bfe0c4;border-radius:12px;padding:14px;display:grid;gap:8px}
+.done b{color:var(--ok);font-size:17px}
+.sms{background:#eef1f6;border-radius:16px 16px 16px 4px;padding:10px 12px;font-size:14px;max-width:34ch}
+.sms small{display:block;color:var(--mute);font-size:12px;margin-bottom:2px}
+.rlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.ritem{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff;text-align:left;display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:15px}
+.ritem em{font-style:normal;font-size:13px;color:var(--mute);white-space:nowrap}
+.ritem.on{border-color:var(--org);box-shadow:0 0 0 2px var(--org) inset;background:var(--org-l)}
+.ex{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;background:var(--cream);color:var(--mute);border-radius:99px;padding:2px 8px}
+.photo{border:2px dashed var(--line);border-radius:10px;padding:14px;text-align:center;color:var(--mute);font-size:14px;background:#fff}
+.photo.got{border-style:solid;border-color:var(--ok);color:var(--ok);background:var(--ok-l)}
+.find{display:flex;gap:8px}
+.find input{flex:1}
+.tl{display:grid;gap:0;margin:4px 0 0;padding:0;list-style:none}
+.tl li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding-bottom:16px;position:relative}
+.tl li:before{content:"";position:absolute;left:13px;top:26px;bottom:0;width:2px;background:var(--line)}
+.tl li:last-child:before{display:none}
+.tl .b{width:28px;height:28px;border-radius:50%;border:2px solid var(--line);background:#fff;display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--mute)}
+.tl li.d .b{background:var(--ok);border-color:var(--ok);color:#fff}
+.tl li.c .b{background:var(--org);border-color:var(--org);color:#fff}
+.tl li.d:before{background:var(--ok)}
+.tl strong{display:block;font-size:15px}
+.tl span{font-size:14px;color:var(--mute)}
+.approve{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.approve .btn{padding:9px 14px;min-height:40px;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}
+.stat b{display:block;font-family:Bitter,serif;font-size:26px;line-height:1.1}
+.stat span{font-size:13px;color:var(--mute)}
+.shopgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px;align-items:start;margin-top:20px}
+.lesson{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.lesson:last-child{border-bottom:0}
+.lesson time{font-weight:700}
+.lesson .n{font-weight:600}
+.lesson .t{font-size:13px;color:var(--mute)}
+.pill{font-size:12px;font-weight:700;border-radius:99px;padding:3px 9px;white-space:nowrap}
+.pill.new{background:var(--org-l);color:var(--org-d)}
+.pill.on{background:#e6ecf7;color:var(--sky)}
+.ticket{display:grid;gap:6px;padding:11px 0;border-bottom:1px solid var(--line)}
+.ticket:last-child{border-bottom:0}
+.ticket .h{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+.ticket .h b{font-size:15px}
+.ticket .h span{font-size:13px;color:var(--mute)}
+.ticket select{min-height:38px;padding:6px 10px;font-size:14px}
+.sent{font-size:13px;color:var(--ok);font-weight:600}
+.close{display:grid;gap:8px}
+.cl{display:flex;justify-content:space-between;gap:10px;font-size:14px;border-bottom:1px dashed var(--line);padding-bottom:6px}
+.cl b{font-weight:600}
+.addc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:8px}
+.addc input,.addc select{min-height:40px;padding:6px 10px;font-size:14px}
+.addc button{padding:6px 12px;min-height:40px;font-size:14px}
+.costs{background:var(--cream);border-radius:12px;padding:14px;display:grid;gap:6px;font-size:14px}
+.costs b{font-family:Bitter,serif;font-size:16px}
+footer{background:var(--brown);color:#d8c7bd;font-size:14px;padding:22px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap}
+footer b{color:#fff;display:block;font-family:Bitter,serif;letter-spacing:.05em;text-transform:uppercase}
+.toast{position:fixed;left:50%;bottom:18px;transform:translate(-50%,120%);background:var(--brown);color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;transition:transform .25s;max-width:calc(100vw - 24px);z-index:9}
+.toast.on{transform:translate(-50%,0)}
+@media (max-width:900px){.two,.shopgrid{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){
+ .wrap{padding:0 14px}
+ .top{padding:12px 14px}
+ .brand span{display:none}
+ .call a{padding:6px 11px;font-size:14px}
+ nav .wrap{justify-content:space-between;gap:0}
+ nav a{padding:12px 4px 10px;letter-spacing:.04em;font-size:12px}
+ .hero{padding:24px 0 22px}
+ .hero p{font-size:15px}
+ .box{padding:14px;border-radius:12px}
+ .slots{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 6px}
+ .row2{grid-template-columns:minmax(0,1fr)}
+ .stats{gap:8px}
+ .stat{padding:10px}
+ .stat b{font-size:22px}
+ .lesson{grid-template-columns:54px minmax(0,1fr) auto;gap:8px}
+ .addc{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .addc button{grid-column:1/-1}
+}
+</style>
+</head><body>
+<div class="note"><div class="wrap"><span>A redesign idea for Neil Douglas Guitar Shop by Gobind, <a href="https://gmakkar.ca">gmakkar.ca</a>. Sample data, not a live page.</span><span><a href="#lessons">Customer view</a> · <a href="#shop">Shop's view</a></span></div></div>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="#lessons"><b>Neil Douglas Guitar Shop</b><span>Sales · Repairs · Lessons · 829 12th St., New Westminster</span></a>
+    <div class="call"><a href="#lessons" class="p">Book a lesson</a><a href="tel:6045258512">604 525 8512</a></div>
+  </div>
+  <nav><div class="wrap"><a href="#lessons" data-v="lessons">Lessons</a><a href="#repairs" data-v="repairs">Repairs</a><a href="#track" data-v="track">Track repair</a><a href="#shop" data-v="shop">Shop view</a></div></nav>
+</header>
+
+<section class="hero"><div class="wrap">
+  <span class="script">Proud to be in New Westminster since 1968</span>
+  <h1 id="heroT">Book your first lesson in under a minute</h1>
+  <p id="heroP">Pick an instrument and a teacher, choose a weekly time that's open, and you're in. No phone tag.</p>
+  <div class="today" id="today"></div>
+</div></section>
+
+<main><div class="wrap">
+
+<!-- LESSONS -->
+<section class="view" id="v-lessons">
+ <div class="two">
+  <div class="box">
+   <div class="step"><i>1</i><h2>What do you want to play?</h2></div>
+   <div class="chips" id="inst"></div>
+   <div class="step"><i>2</i><h3>Pick a teacher</h3></div>
+   <div class="teachers" id="tch"></div>
+   <div class="step"><i>3</i><h3>Choose a weekly time</h3></div>
+   <p class="muted">Open spots for the next week. Lessons are 30 minutes, same time each week.</p>
+   <div class="slots" id="slots"></div>
+   <div class="step"><i>4</i><h3>Your details</h3></div>
+   <div class="row2">
+    <label>Student's name<input type="text" id="lName" value="Maya" autocomplete="off"></label>
+    <label>Level<select id="lLevel"><option>Total beginner</option><option>Played a little</option><option>Intermediate</option><option>Advanced</option></select></label>
+   </div>
+   <div class="row2">
+    <label>Mobile for reminders<input type="tel" id="lPhone" value="604 555 0142"></label>
+    <div style="display:grid;gap:5px"><span style="font-size:14px;font-weight:600">Where</span><div class="seg" id="where"><button type="button" class="on">In the studio</button><button type="button">Online</button></div></div>
+   </div>
+  </div>
+  <div class="box" style="position:sticky;top:12px" id="lBox">
+   <h2>Your lesson</h2>
+   <div class="sum" id="lSum"></div>
+   <button class="btn" id="lBook" disabled>Book first lesson</button>
+   <p class="muted">$32 per 30-minute weekly lesson, one-on-one. Pay at your first lesson.</p>
+   <div id="lDone"></div>
+  </div>
+ </div>
+</section>
+
+<!-- REPAIRS -->
+<section class="view" id="v-repairs">
+ <div class="two">
+  <div class="box">
+   <div class="step"><i>1</i><h2>What does it need?</h2></div>
+   <p class="muted">Mark Wolfe has teched for Bad Company and Queen. Pick what's closest and he'll confirm the price when he sees it.</p>
+   <p class="muted" style="margin-top:-6px"><span class="ex">Example prices</span> The shop would set its own.</p>
+   <div class="rlist" id="rlist"></div>
+   <div class="step"><i>2</i><h3>Tell us about it</h3></div>
+   <div class="row2">
+    <label>Instrument<select id="rInst"><option>Acoustic guitar</option><option>Electric guitar</option><option>Bass</option><option>Classical guitar</option><option>Ukulele</option></select></label>
+    <label>Drop-off day<select id="rDay"></select></label>
+   </div>
+   <label>What's going on?<textarea id="rNote">Buzzing on the low E around the 5th fret, and the action feels high.</textarea></label>
+   <button type="button" class="photo" id="rPhoto">+ Add a photo (optional)</button>
+   <div class="row2">
+    <label>Your name<input type="text" id="rName" value="Sam" autocomplete="off"></label>
+    <label>Mobile for updates<input type="tel" id="rPhone" value="604 555 0199"></label>
+   </div>
+  </div>
+  <div class="box" style="position:sticky;top:12px">
+   <h2>Your estimate</h2>
+   <div class="sum" id="rSum"></div>
+   <button class="btn" id="rGo" disabled>Request repair</button>
+   <p class="muted">You get a ticket number and a text when the estimate is ready, when work starts, and when it's ready to pick up.</p>
+   <div id="rDone"></div>
+  </div>
+ </div>
+</section>
+
+<!-- TRACK -->
+<section class="view" id="v-track">
+ <div class="two">
+  <div class="box">
+   <h2>Where's my guitar?</h2>
+   <p class="muted">Enter your ticket number from the drop-off receipt or text. Try ND-2417 or ND-2409.</p>
+   <div class="find"><input type="text" id="tNum" value="ND-2417" aria-label="Ticket number"><button class="btn" id="tGo">Check</button></div>
+   <div id="tOut"></div>
+  </div>
+  <div class="box">
+   <h3>Texts you'd get</h3>
+   <div id="tSms" style="display:grid;gap:10px"></div>
+  </div>
+ </div>
+</section>
+
+<!-- SHOP -->
+<section class="view" id="v-shop">
+ <div class="stats" id="stats"></div>
+ <div class="shopgrid">
+  <div class="box">
+   <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h2>Studio today</h2><select id="sTeach" style="width:auto;min-height:38px;padding:6px 10px;font-size:14px"><option value="">All teachers</option></select></div>
+   <div id="sLessons"></div>
+  </div>
+  <div style="display:grid;gap:20px">
+   <div class="box">
+    <h2>Repair bench</h2>
+    <p class="muted">Change a status and the customer gets a text.</p>
+    <div id="sBench"></div>
+   </div>
+   <div class="box">
+    <h2>Hours and closures</h2>
+    <p class="muted">Add a date once. The weekday fills itself in and the homepage updates.</p>
+    <div class="close" id="sClose"></div>
+    <div class="addc"><input type="date" id="cDate" aria-label="Date"><select id="cWhat" aria-label="Hours"><option>Closed</option><option>12 noon to 5:30 PM</option><option>10:30 AM to 5 PM</option></select><button class="btn" id="cAdd" type="button">Add</button></div>
+   </div>
+   <div class="costs">
+    <b>What this costs to run</b>
+    <span>Hosting on a free tier, so no monthly site-builder fee.</span>
+    <span>Text updates cost about a cent each.</span>
+    <span>You own the code and the customer list.</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+</div></main>
+
+<footer><div class="wrap"><div><b>Neil Douglas Guitar Shop</b>829 12th St. · New Westminster, BC V3M 4K4 · 604 525 8512</div><div>Redesign concept by Gobind · gmakkar.ca</div></div></footer>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const loc=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const DAYS=['Mon','Tue','Wed','Thu','Fri','Sat'];
+const INST=['Guitar','Piano','Voice','Ukulele','Bass','Drums'];
+const T=[
+ {n:'Dylan Knippelberg',i:['Guitar','Piano','Drums','Bass'],d:'Rock, pop, jazz, blues, country, classical'},
+ {n:'Shockk',i:['Guitar'],d:'Rock, improv, atmospheric'},
+ {n:'Alexis Nery',i:['Guitar','Bass','Ukulele'],d:'Beginners 6 to 60, up to shredding'},
+ {n:'John Oliver',i:['Guitar'],d:'Advanced classical guitar, composition'},
+ {n:'Dominik Doray',i:['Piano'],d:'Classical, pop, hip hop'},
+ {n:'Studio match',i:['Voice'],d:"We'll pair you with the right teacher"}
+];
+const TIMES={Mon:['3:30','4:30','6:00','7:30'],Tue:['3:00','4:00','5:30','8:00'],Wed:['3:30','5:00','6:30','8:30'],Thu:['4:00','4:30','6:00','7:00'],Fri:['3:00','4:30','5:30','7:30'],Sat:['9:30','11:00','1:00','3:30']};
+let st={inst:'Guitar',t:'Alexis Nery',slot:null,where:'In the studio'};
+function hash(s){let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return h}
+function taken(t,d,tm){return hash(t+d+tm)%3===0}
+function toast(m){const e=$('#toast');e.textContent=m;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2600)}
+
+/* today's hours, computed so dates never go stale */
+const REG={0:null,1:null,2:[12,17.5],3:[12,17.5],4:[12,17.5],5:[12,17.5],6:[10.5,17]};
+let closures=[{d:'2026-12-25',w:'Closed'},{d:'2026-12-26',w:'Closed'}];
+const fmtD=s=>{const d=new Date(s+'T12:00:00');return d.toLocaleDateString('en-CA',{weekday:'long',month:'long',day:'numeric'})};
+const fmtH=h=>{const hr=Math.floor(h),m=h%1?':30':'';return (hr>12?hr-12:hr)+m+(hr>=12?' PM':' AM')};
+function renderToday(){
+ const now=new Date(),iso=loc(now),c=closures.find(x=>x.d===iso);
+ const r=REG[now.getDay()];let txt,open;
+ if(c){open=c.w!=='Closed';txt='Today: '+c.w}
+ else if(r){open=true;txt='Store open today '+fmtH(r[0])+' to '+fmtH(r[1])}
+ else{open=false;txt='Store closed today. Studio lessons as booked.'}
+ const next=closures.filter(x=>x.d>iso).sort((a,b)=>a.d<b.d?-1:1)[0];
+ $('#today').innerHTML='<span class="dot'+(open?'':' off')+'"></span><span>'+txt+'</span>'+(next?'<span style="opacity:.8">· Next: '+fmtD(next.d)+', '+next.w.toLowerCase()+'</span>':'');
+}
+
+/* lessons */
+function renderInst(){$('#inst').innerHTML=INST.map(i=>'<button class="chip'+(i===st.inst?' on':'')+'" data-i="'+i+'">'+i+'</button>').join('')}
+function renderTeach(){
+ const list=T.filter(t=>t.i.includes(st.inst));
+ if(!list.find(t=>t.n===st.t)){st.t=list[0].n;st.slot=null}
+ $('#tch').innerHTML=list.map(t=>'<button class="tch'+(t.n===st.t?' on':'')+'" data-t="'+t.n+'"><b>'+t.n+'</b><span>'+t.d+'</span></button>').join('');
+}
+function renderSlots(){
+ $('#slots').innerHTML=DAYS.map(d=>'<div class="day"><h4>'+d+'</h4>'+TIMES[d].map(tm=>{const k=d+' '+tm,tk=taken(st.t,d,tm);return '<button class="slot'+(st.slot===k?' on':'')+'" data-s="'+k+'"'+(tk?' disabled aria-label="'+k+' taken"':'')+'>'+tm+'</button>'}).join('')+'</div>').join('');
+}
+function pm(k){const [d,t]=k.split(' ');const h=+t.split(':')[0];return d+' at '+t+(d==='Sat'&&h>=9&&h<12?' AM':' PM')}
+function renderLSum(){
+ $('#lSum').innerHTML='<div><span>Instrument</span><span>'+st.inst+'</span></div><div><span>Teacher</span><span>'+st.t+'</span></div><div><span>Weekly time</span><span>'+(st.slot?pm(st.slot):'Pick a time')+'</span></div><div><span>Where</span><span>'+st.where+'</span></div>';
+ $('#lBook').disabled=!st.slot;
+}
+function renderL(){renderInst();renderTeach();renderSlots();renderLSum()}
+$('#inst').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;st.inst=b.dataset.i;st.slot=null;$('#lDone').innerHTML='';renderL()};
+$('#tch').onclick=e=>{const b=e.target.closest('[data-t]');if(!b)return;st.t=b.dataset.t;st.slot=null;$('#lDone').innerHTML='';renderL()};
+$('#slots').onclick=e=>{const b=e.target.closest('[data-s]');if(!b||b.disabled)return;st.slot=b.dataset.s;$('#lDone').innerHTML='';renderSlots();renderLSum()};
+$('#where').onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('#where button').forEach(x=>x.classList.toggle('on',x===b));st.where=b.textContent;renderLSum()};
+$('#lBook').onclick=()=>{
+ const nm=$('#lName').value.trim()||'Student';
+ $('#lDone').innerHTML='<div class="done"><b>Booked. See you '+pm(st.slot).replace(' at',' at')+'.</b><span style="font-size:14px">'+nm+' is on '+st.t+"'s list. The shop sees it right away, no call needed.</span><div class=\"sms\"><small>Text the day before</small>Hi "+nm+', reminder: '+st.inst.toLowerCase()+' with '+st.t.split(' ')[0]+' tomorrow '+pm(st.slot).split(' at ')[1]+'. Reply C to reschedule. Neil Douglas Guitar Shop</div></div>';
+ booked.unshift({tm:st.slot.split(' ')[1],n:nm,t:st.t,i:st.inst,k:'new',d:st.slot.split(' ')[0]});renderShop();toast('First lesson booked');
+};
+
+/* repairs */
+const R=[['Restring',15,25],['Set-up',60,90],['Fret dress',120,200],['Re-glue bridge',120,180],['Custom bone nut',80,120],['Custom bone saddle',60,90],['Cracked headstock',150,300],['Wiring and pickups',60,150]];
+let rSel=1,photo=false;
+function dayOpts(){const o=[],d=new Date();for(let i=1;o.length<6&&i<14;i++){const x=new Date(d);x.setDate(d.getDate()+i);const iso=loc(x);if(REG[x.getDay()]&&!closures.find(c=>c.d===iso&&c.w==='Closed'))o.push(x.toLocaleDateString('en-CA',{weekday:'short',month:'short',day:'numeric'}))}$('#rDay').innerHTML=o.map(x=>'<option>'+x+'</option>').join('')}
+function renderR(){
+ $('#rlist').innerHTML=R.map((r,i)=>'<button class="ritem'+(i===rSel?' on':'')+'" data-r="'+i+'"><span>'+r[0]+'</span><em>$'+r[1]+'–'+r[2]+'</em></button>').join('');
+ const r=R[rSel];
+ $('#rSum').innerHTML='<div><span>Repair</span><span>'+r[0]+'</span></div><div><span>Ballpark</span><span>$'+r[1]+' to $'+r[2]+' <span class="ex">example</span></span></div><div><span>Drop-off</span><span>'+$('#rDay').value+'</span></div><div><span>Photo</span><span>'+(photo?'Added':'None')+'</span></div>';
+ $('#rGo').disabled=false;
+}
+$('#rlist').onclick=e=>{const b=e.target.closest('[data-r]');if(!b)return;rSel=+b.dataset.r;$('#rDone').innerHTML='';renderR()};
+$('#rDay').onchange=renderR;
+$('#rPhoto').onclick=()=>{photo=!photo;$('#rPhoto').classList.toggle('got',photo);$('#rPhoto').textContent=photo?'✓ neck-close-up.jpg added':'+ Add a photo (optional)';renderR()};
+$('#rGo').onclick=()=>{
+ const nm=$('#rName').value.trim()||'Customer',id='ND-24'+(20+bench.length);
+ bench.unshift({id,n:nm,w:$('#rInst').value+' · '+R[rSel][0],s:0});
+ tickets[id]={w:$('#rInst').value+' · '+R[rSel][0],n:nm,s:0,est:'$'+R[rSel][1]+' to $'+R[rSel][2]};
+ $('#rDone').innerHTML='<div class="done"><b>Ticket '+id+' created</b><span style="font-size:14px">Bring it in '+$('#rDay').value+'. Mark confirms the price before any work starts.</span><a href="#track" data-tk="'+id+'" style="font-weight:700">Track '+id+'</a></div>';
+ renderShop();toast('Repair ticket '+id+' created');
+};
+$('#rDone').onclick=e=>{const a=e.target.closest('[data-tk]');if(a)$('#tNum').value=a.dataset.tk};
+
+/* track */
+const STEPS=['Dropped off','Estimate ready','On the bench','Ready for pickup'];
+const tickets={'ND-2417':{w:'Acoustic guitar · Set-up',n:'Sam',s:1,est:'$75'},'ND-2409':{w:'Electric guitar · Wiring and pickups',n:'Priya',s:2,est:'$110'}};
+const smsText=(t,s,id)=>[ 'Hi '+t.n+', we have your '+t.w.split(' · ')[0].toLowerCase()+' ('+id+'). We\'ll text the estimate soon.', 'Hi '+t.n+', estimate for '+id+': '+t.est+'. Reply YES to approve or tap the link.', 'Good news, '+id+' is on Mark\'s bench now.', id+' is ready! Pick up Tue to Fri 12 to 5:30, Sat 10:30 to 5.'][s];
+function renderTrack(){
+ const id=$('#tNum').value.trim().toUpperCase(),t=tickets[id];
+ if(!t){$('#tOut').innerHTML='<p class="muted">No ticket '+id+' found. Check the number on your receipt.</p>';$('#tSms').innerHTML='';return}
+ $('#tOut').innerHTML='<div class="sum"><div><span>Ticket</span><span>'+id+'</span></div><div><span>Instrument</span><span>'+t.w+'</span></div></div><ol class="tl">'+STEPS.map((s,i)=>'<li class="'+(i<t.s?'d':i===t.s?'c':'')+'"><span class="b">'+(i<t.s?'✓':i+1)+'</span><div><strong>'+s+'</strong><span>'+(i===1?'Estimate '+t.est:i===3?'Shop hours apply':i===0?'Logged at the counter':'Mark is working on it')+'</span>'+(i===1&&t.s===1?'<div class="approve"><button class="btn" data-ap>Approve '+t.est+'</button><button class="btn ghost" data-call>Call me first</button></div>':'')+'</div></li>').join('')+'</ol>';
+ $('#tSms').innerHTML=STEPS.slice(0,t.s+1).map((s,i)=>'<div class="sms"><small>'+s+'</small>'+smsText(t,i,id)+'</div>').join('');
+}
+$('#tGo').onclick=renderTrack;
+$('#tNum').onkeydown=e=>{if(e.key==='Enter')renderTrack()};
+$('#tOut').onclick=e=>{const id=$('#tNum').value.trim().toUpperCase();if(e.target.closest('[data-ap]')){tickets[id].s=2;const b=bench.find(x=>x.id===id);if(b)b.s=2;renderTrack();renderShop();toast('Approved. Mark can start.')}if(e.target.closest('[data-call]'))toast('Got it, the shop will call you')};
+
+/* shop */
+let booked=[{tm:'12:30',n:'Leo',t:'Dylan Knippelberg',i:'Drums',k:''},{tm:'3:30',n:'Ava',t:'Alexis Nery',i:'Ukulele',k:''},{tm:'4:00',n:'Jordan',t:'John Oliver',i:'Guitar',k:'on'},{tm:'4:30',n:'Noor',t:'Dominik Doray',i:'Piano',k:''},{tm:'5:30',n:'Ethan',t:'Shockk',i:'Guitar',k:''},{tm:'6:00',n:'Grace',t:'Alexis Nery',i:'Bass',k:''},{tm:'7:00',n:'Ravi',t:'Dylan Knippelberg',i:'Guitar',k:''}];
+const bench=[{id:'ND-2417',n:'Sam',w:'Acoustic guitar · Set-up',s:1},{id:'ND-2409',n:'Priya',w:'Electric guitar · Wiring and pickups',s:2},{id:'ND-2403',n:'Chris',w:'Classical guitar · Re-glue bridge',s:2},{id:'ND-2398',n:'Dee',w:'Bass · Fret dress',s:3}];
+$('#sTeach').innerHTML+=T.slice(0,5).map(t=>'<option>'+t.n+'</option>').join('');
+$('#sTeach').onchange=renderShop;
+function renderShop(){
+ const f=$('#sTeach').value,ls=booked.filter(b=>!f||b.t===f);
+ $('#stats').innerHTML=[[booked.length,'lessons on the list'],[booked.filter(b=>b.k==='new').length,'booked online today'],[bench.filter(b=>b.s<3).length,'repairs in progress'],[bench.filter(b=>b.s===3).length,'ready for pickup']].map(s=>'<div class="stat"><b>'+s[0]+'</b><span>'+s[1]+'</span></div>').join('');
+ $('#sLessons').innerHTML=ls.length?ls.map(b=>'<div class="lesson"><time>'+b.tm+'</time><div><div class="n">'+b.n+' · '+b.i+'</div><div class="t">'+b.t+'</div></div>'+(b.k==='new'?'<span class="pill new">New, starts '+b.d+'</span>':b.k==='on'?'<span class="pill on">Online</span>':'<span></span>')+'</div>').join(''):'<p class="muted">No lessons for this teacher today.</p>';
+ $('#sBench').innerHTML=bench.map((b,i)=>'<div class="ticket"><div class="h"><b>'+b.id+' · '+b.n+'</b><span>'+b.w+'</span></div><select data-b="'+i+'" aria-label="Status for '+b.id+'">'+STEPS.map((s,j)=>'<option value="'+j+'"'+(j===b.s?' selected':'')+'>'+s+'</option>').join('')+'</select><span class="sent" id="sent'+i+'"></span></div>').join('');
+}
+$('#sBench').onchange=e=>{const s=e.target.closest('[data-b]');if(!s)return;const i=+s.dataset.b,b=bench[i];b.s=+s.value;if(tickets[b.id])tickets[b.id].s=b.s;renderShop();$('#sent'+i).textContent='✓ Text sent to '+b.n+': "'+STEPS[b.s]+'"';toast('Text sent to '+b.n)};
+function renderClose(){$('#sClose').innerHTML=closures.sort((a,b)=>a.d<b.d?-1:1).map(c=>'<div class="cl"><span>'+fmtD(c.d)+'</span><b>'+c.w+'</b></div>').join('')}
+$('#cAdd').onclick=()=>{const d=$('#cDate').value;if(!d){toast('Pick a date first');return}closures=closures.filter(c=>c.d!==d);closures.push({d,w:$('#cWhat').value});renderClose();renderToday();dayOpts();renderR();toast(fmtD(d)+' added')};
+
+/* views */
+const HERO={lessons:['Book your first lesson in under a minute',"Pick an instrument and a teacher, choose a weekly time that's open, and you're in. No phone tag."],repairs:['Get a repair estimate without calling','Tell us what it needs, add a photo, pick a drop-off day. You get a ticket and text updates.'],track:['See where your guitar is','From drop-off to ready for pickup, with a text at every step.'],shop:["The shop's side","Today's lessons, the repair bench and your hours, all in one place."]};
+function show(){const v=(location.hash.slice(1)||'lessons');const k=HERO[v]?v:'lessons';$$('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+k));$$('nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===k));$('#heroT').textContent=HERO[k][0];$('#heroP').textContent=HERO[k][1];if(k==='track')renderTrack()}
+addEventListener('hashchange',()=>{show();scrollTo(0,0)});
+const n=new Date();$('#cDate').value=loc(new Date(n.getFullYear(),11,31));
+renderToday();renderL();dayOpts();renderR();renderShop();renderClose();show();
+}
+</script>
+</body></html>
