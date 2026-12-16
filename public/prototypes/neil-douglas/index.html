@@ -134,8 +134,8 @@ textarea{min-height:84px;resize:vertical}
 footer{background:var(--brown);color:#d8c7bd;font-size:14px;padding:22px 0}
 footer .wrap{display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap}
 footer b{color:#fff;display:block;font-family:Bitter,serif;letter-spacing:.05em;text-transform:uppercase}
-.toast{position:fixed;left:50%;bottom:18px;transform:translate(-50%,120%);background:var(--brown);color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;transition:transform .25s;max-width:calc(100vw - 24px);z-index:9}
-.toast.on{transform:translate(-50%,0)}
+.toast{position:fixed;left:50%;bottom:18px;transform:translate(-50%,20px);opacity:0;visibility:hidden;transition:transform .25s,opacity .25s,visibility .25s;background:var(--brown);color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;max-width:calc(100vw - 24px);z-index:9}
+.toast.on{transform:translate(-50%,0);opacity:1;visibility:visible}
 @media (max-width:900px){.two,.shopgrid{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){
  .wrap{padding:0 14px}
@@ -320,7 +320,7 @@ function renderToday(){
  else if(r){open=true;txt='Store open today '+fmtH(r[0])+' to '+fmtH(r[1])}
  else{open=false;txt='Store closed today. Studio lessons as booked.'}
  const next=closures.filter(x=>x.d>iso).sort((a,b)=>a.d<b.d?-1:1)[0];
- $('#today').innerHTML='<span class="dot'+(open?'':' off')+'"></span><span>'+txt+'</span>'+(next?'<span style="opacity:.8">· Next: '+fmtD(next.d)+', '+next.w.toLowerCase()+'</span>':'');
+ $('#today').innerHTML='<span class="dot'+(open?'':' off')+'"></span><span>'+txt+'</span>'+(next?'<span style="opacity:.8">Next: '+fmtD(next.d)+', '+next.w.toLowerCase()+'</span>':'');
 }
 
 /* lessons */
