@@ -1,0 +1,6 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<style>body{margin:0;padding:10px;background:#888;font:12px sans-serif}.row{display:flex;gap:10px;align-items:flex-start}iframe{border:0;background:#fff;flex:none}b{display:block;color:#fff}</style></head><body>
+<script>
+const q=new URLSearchParams(location.search);const src=q.get('src')||'index.html';const h=q.get('h')||'';const ht=+(q.get('ht')||1500);
+document.write('<div class="row">'+[360,390,430].map(w=>'<div><b>'+w+'px '+h+'</b><iframe width="'+w+'" height="'+ht+'" src="'+src+h+'"></iframe></div>').join('')+'</div>');
+</script></body></html>
